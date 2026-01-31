@@ -1,0 +1,74 @@
+============================================================
+OXFORD UNITED ASSET VALUATION REPORT
+Championship Football Club (2025-2026 Season)
+============================================================
+
+💰 TOTAL SQUAD ASSET VALUE: £214,743,154
+
+   Market Value: £56,550,000
+   Contract Liability: £1,827,296
+   Net Asset Value: £214,743,154
+
+============================================================
+🌟 TOP 5 ASSETS (Best Value Players)
+============================================================
+
+1. Jack Currie (DF, 23)
+   Value: £26,293,053
+   Percentile: 50th
+   Injuries: 0
+
+2. Will Lankshear (FW, 20)
+   Value: £9,322,507
+   Percentile: 50th
+   Injuries: 0
+
+3. Nik Prelec (FW, 24)
+   Value: £7,548,505
+   Percentile: 50th
+   Injuries: 0
+
+4. Mark Harris (FW, 27)
+   Value: £7,427,005
+   Percentile: 50th
+   Injuries: 0
+
+5. Gatlin O'Donkor (FW, 21)
+   Value: £6,873,505
+   Percentile: 50th
+   Injuries: 0
+
+============================================================
+⚠️  WORST 3 CONTRACTS (Negative Value)
+============================================================
+
+1. Matt Ingram (GK, 32)
+   Asset Value: £4,562,005
+   Contract Owed: £42,995
+
+2. Elliott Moore (DF, 28)
+   Asset Value: £4,974,505
+   Contract Owed: £42,995
+
+3. Hidde ter Avest (DF, 28)
+   Asset Value: £4,974,505
+   Contract Owed: £42,995
+
+============================================================
+📊 VALUE BY POSITION
+============================================================
+
+MF : £  90,958,872 (15 players, avg 50th percentile)
+DF : £  69,581,091 (9 players, avg 50th percentile)
+FW : £  44,236,781 (6 players, avg 50th percentile)
+GK : £   9,966,410 (2 players, avg 50th percentile)
+
+============================================================
+KEY INSIGHTS
+============================================================
+
+• Squad struggling in Championship (23rd place)
+• Young core assets provide sell-on value potential
+• Total asset value: £214.7M
+• Average player age: 26.9 years
+• Midfield is strongest position by total value
